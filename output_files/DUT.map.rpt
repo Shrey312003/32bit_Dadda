@@ -1,0 +1,293 @@
+Analysis & Elaboration report for DUT
+Fri Nov 03 12:35:58 2023
+Quartus Prime Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Elaboration Summary
+  3. Parallel Compilation
+  4. Analysis & Elaboration Settings
+  5. Port Connectivity Checks: "Dadda_MAC:add_instance|brentkung:bk1|andgate:and_34"
+  6. Port Connectivity Checks: "Dadda_MAC:add_instance|brentkung:bk1"
+  7. Port Connectivity Checks: "Dadda_MAC:add_instance|Full_Adder:fa123"
+  8. Port Connectivity Checks: "Dadda_MAC:add_instance|Full_Adder:fa64"
+  9. Port Connectivity Checks: "Dadda_MAC:add_instance|Full_Adder:fa59"
+ 10. Port Connectivity Checks: "Dadda_MAC:add_instance|Half_Adder:ha10"
+ 11. Port Connectivity Checks: "Dadda_MAC:add_instance|Full_Adder:fa15"
+ 12. Port Connectivity Checks: "Dadda_MAC:add_instance|andgate:\loop0:12:L100"
+ 13. Analysis & Elaboration Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2020  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+
+
+
++----------------------------------------------------------------------------------+
+; Analysis & Elaboration Summary                                                   ;
++------------------------------------+---------------------------------------------+
+; Analysis & Elaboration Status      ; Successful - Fri Nov 03 12:35:58 2023       ;
+; Quartus Prime Version              ; 20.1.1 Build 720 11/11/2020 SJ Lite Edition ;
+; Revision Name                      ; DUT                                         ;
+; Top-level Entity Name              ; DUT                                         ;
+; Family                             ; MAX 10                                      ;
+; Total logic elements               ; N/A until Partition Merge                   ;
+;     Total combinational functions  ; N/A until Partition Merge                   ;
+;     Dedicated logic registers      ; N/A until Partition Merge                   ;
+; Total registers                    ; N/A until Partition Merge                   ;
+; Total pins                         ; N/A until Partition Merge                   ;
+; Total virtual pins                 ; N/A until Partition Merge                   ;
+; Total memory bits                  ; N/A until Partition Merge                   ;
+; Embedded Multiplier 9-bit elements ; N/A until Partition Merge                   ;
+; Total PLLs                         ; N/A until Partition Merge                   ;
+; UFM blocks                         ; N/A until Partition Merge                   ;
+; ADC blocks                         ; N/A until Partition Merge                   ;
++------------------------------------+---------------------------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 8           ;
+; Maximum allowed            ; 4           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 1           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
++----------------------------+-------------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Analysis & Elaboration Settings                                                                            ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Option                                                           ; Setting            ; Default Value      ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Device                                                           ; 10M25SAE144C8G     ;                    ;
+; Top-level entity name                                            ; DUT                ; DUT                ;
+; Family name                                                      ; MAX 10             ; Cyclone V          ;
+; Use smart compilation                                            ; Off                ; Off                ;
+; Enable parallel Assembler and Timing Analyzer during compilation ; On                 ; On                 ;
+; Enable compact report table                                      ; Off                ; Off                ;
+; Restructure Multiplexers                                         ; Auto               ; Auto               ;
+; Create Debugging Nodes for IP Cores                              ; Off                ; Off                ;
+; Preserve fewer node names                                        ; On                 ; On                 ;
+; Intel FPGA IP Evaluation Mode                                    ; Enable             ; Enable             ;
+; Verilog Version                                                  ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                     ; VHDL_1993          ; VHDL_1993          ;
+; State Machine Processing                                         ; Auto               ; Auto               ;
+; Safe State Machine                                               ; Off                ; Off                ;
+; Extract Verilog State Machines                                   ; On                 ; On                 ;
+; Extract VHDL State Machines                                      ; On                 ; On                 ;
+; Ignore Verilog initial constructs                                ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                       ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                   ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                          ; On                 ; On                 ;
+; Infer RAMs from Raw Logic                                        ; On                 ; On                 ;
+; Parallel Synthesis                                               ; On                 ; On                 ;
+; DSP Block Balancing                                              ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                               ; On                 ; On                 ;
+; Power-Up Don't Care                                              ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                     ; Off                ; Off                ;
+; Remove Duplicate Registers                                       ; On                 ; On                 ;
+; Ignore CARRY Buffers                                             ; Off                ; Off                ;
+; Ignore CASCADE Buffers                                           ; Off                ; Off                ;
+; Ignore GLOBAL Buffers                                            ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                        ; Off                ; Off                ;
+; Ignore LCELL Buffers                                             ; Off                ; Off                ;
+; Ignore SOFT Buffers                                              ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                   ; Off                ; Off                ;
+; Optimization Technique                                           ; Balanced           ; Balanced           ;
+; Carry Chain Length                                               ; 70                 ; 70                 ;
+; Auto Carry Chains                                                ; On                 ; On                 ;
+; Auto Open-Drain Pins                                             ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                            ; Off                ; Off                ;
+; Auto ROM Replacement                                             ; On                 ; On                 ;
+; Auto RAM Replacement                                             ; On                 ; On                 ;
+; Auto DSP Block Replacement                                       ; On                 ; On                 ;
+; Auto Shift Register Replacement                                  ; Auto               ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                  ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                    ; On                 ; On                 ;
+; Strict RAM Replacement                                           ; Off                ; Off                ;
+; Allow Synchronous Control Signals                                ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                           ; Off                ; Off                ;
+; Auto RAM Block Balancing                                         ; On                 ; On                 ;
+; Auto RAM to Logic Cell Conversion                                ; Off                ; Off                ;
+; Auto Resource Sharing                                            ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                    ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing              ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives                ; Off                ; Off                ;
+; Timing-Driven Synthesis                                          ; On                 ; On                 ;
+; Report Parameter Settings                                        ; On                 ; On                 ;
+; Report Source Assignments                                        ; On                 ; On                 ;
+; Report Connectivity Checks                                       ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                               ; Off                ; Off                ;
+; Synchronization Register Chain Length                            ; 2                  ; 2                  ;
+; Power Optimization During Synthesis                              ; Normal compilation ; Normal compilation ;
+; HDL message level                                                ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                  ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report         ; 5000               ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report               ; 5000               ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report        ; 100                ; 100                ;
+; Clock MUX Protection                                             ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                      ; Off                ; Off                ;
+; Block Design Naming                                              ; Auto               ; Auto               ;
+; SDC constraint protection                                        ; Off                ; Off                ;
+; Synthesis Effort                                                 ; Auto               ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal     ; On                 ; On                 ;
+; Pre-Mapping Resynthesis Optimization                             ; Off                ; Off                ;
+; Analysis & Synthesis Message Level                               ; Medium             ; Medium             ;
+; Disable Register Merging Across Hierarchies                      ; Auto               ; Auto               ;
+; Resource Aware Inference For Block RAM                           ; On                 ; On                 ;
++------------------------------------------------------------------+--------------------+--------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Dadda_MAC:add_instance|brentkung:bk1|andgate:and_34"                                ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; prod ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++------------------------------------------------------------------+
+; Port Connectivity Checks: "Dadda_MAC:add_instance|brentkung:bk1" ;
++-------+-------+----------+---------------------------------------+
+; Port  ; Type  ; Severity ; Details                               ;
++-------+-------+----------+---------------------------------------+
+; b[31] ; Input ; Info     ; Stuck at GND                          ;
+; cin   ; Input ; Info     ; Stuck at GND                          ;
++-------+-------+----------+---------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Dadda_MAC:add_instance|Full_Adder:fa123"                                            ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; sum  ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Dadda_MAC:add_instance|Full_Adder:fa64"                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; cout ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Dadda_MAC:add_instance|Full_Adder:fa59"                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; cout ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Dadda_MAC:add_instance|Half_Adder:ha10"                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; sum  ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Dadda_MAC:add_instance|Full_Adder:fa15"                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; sum  ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "Dadda_MAC:add_instance|andgate:\loop0:12:L100"                                      ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; prod ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++---------------------------------+
+; Analysis & Elaboration Messages ;
++---------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Elaboration
+    Info: Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+    Info: Processing started: Fri Nov 03 12:35:48 2023
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off Dadda_MAC -c DUT --analysis_and_elaboration
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 4 of the 4 processors detected
+Info (12021): Found 12 design units, including 6 entities, in source file components.vhd
+    Info (12022): Found design unit 1: andgate-trivial File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd Line: 13
+    Info (12022): Found design unit 2: xorgate-trivial File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd Line: 24
+    Info (12022): Found design unit 3: abcgate-trivial File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd Line: 36
+    Info (12022): Found design unit 4: Cin_map_G-trivial File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd Line: 51
+    Info (12022): Found design unit 5: Half_Adder-trivial File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd Line: 65
+    Info (12022): Found design unit 6: Full_Adder-trivial File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd Line: 80
+    Info (12023): Found entity 1: andgate File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd Line: 9
+    Info (12023): Found entity 2: xorgate File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd Line: 20
+    Info (12023): Found entity 3: abcgate File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd Line: 32
+    Info (12023): Found entity 4: Cin_map_G File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd Line: 47
+    Info (12023): Found entity 5: Half_Adder File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd Line: 60
+    Info (12023): Found entity 6: Full_Adder File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd Line: 75
+Info (12021): Found 2 design units, including 1 entities, in source file brentkung.vhd
+    Info (12022): Found design unit 1: brentkung-behave File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/brentkung.vhd Line: 14
+    Info (12023): Found entity 1: brentkung File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/brentkung.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file testbench.vhdl
+    Info (12022): Found design unit 1: Testbench-Behave File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/Testbench.vhdl Line: 9
+    Info (12023): Found entity 1: Testbench File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/Testbench.vhdl Line: 7
+Info (12021): Found 2 design units, including 1 entities, in source file dut.vhdl
+    Info (12022): Found design unit 1: DUT-DutWrap File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/DUT.vhdl Line: 12
+    Info (12023): Found entity 1: DUT File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/DUT.vhdl Line: 7
+Info (12021): Found 2 design units, including 1 entities, in source file dadda_mac.vhdl
+    Info (12022): Found design unit 1: Dadda_MAC-struct File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/Dadda_MAC.vhdl Line: 15
+    Info (12023): Found entity 1: Dadda_MAC File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/Dadda_MAC.vhdl Line: 8
+Info (12127): Elaborating entity "DUT" for the top level hierarchy
+Info (12128): Elaborating entity "Dadda_MAC" for hierarchy "Dadda_MAC:add_instance" File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/DUT.vhdl Line: 25
+Info (12128): Elaborating entity "andgate" for hierarchy "Dadda_MAC:add_instance|andgate:\loop0:0:L00" File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/Dadda_MAC.vhdl Line: 85
+Info (12128): Elaborating entity "Half_Adder" for hierarchy "Dadda_MAC:add_instance|Half_Adder:ha0" File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/Dadda_MAC.vhdl Line: 103
+Info (12128): Elaborating entity "Full_Adder" for hierarchy "Dadda_MAC:add_instance|Full_Adder:fa0" File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/Dadda_MAC.vhdl Line: 104
+Info (12128): Elaborating entity "brentkung" for hierarchy "Dadda_MAC:add_instance|brentkung:bk1" File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/Dadda_MAC.vhdl Line: 374
+Warning (10036): Verilog HDL or VHDL warning at brentkung.vhd(82): object "p5_31_0" assigned a value but never read File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/brentkung.vhd Line: 82
+Info (12128): Elaborating entity "xorgate" for hierarchy "Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:0:xor_i" File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/brentkung.vhd Line: 113
+Info (12128): Elaborating entity "Cin_map_G" for hierarchy "Dadda_MAC:add_instance|brentkung:bk1|Cin_map_G:Cin_map_G_1" File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/brentkung.vhd Line: 122
+Info (12128): Elaborating entity "abcgate" for hierarchy "Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_1" File: D:/sem5/VLsi/hw4/Assignment4/Assignment4/brentkung.vhd Line: 126
+Info: Quartus Prime Analysis & Elaboration was successful. 0 errors, 2 warnings
+    Info: Peak virtual memory: 4790 megabytes
+    Info: Processing ended: Fri Nov 03 12:35:58 2023
+    Info: Elapsed time: 00:00:10
+    Info: Total CPU time (on all processors): 00:00:14
+
+

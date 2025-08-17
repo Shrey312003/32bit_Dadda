@@ -1,0 +1,108 @@
+# Reading pref.tcl
+# do DUT_run_msim_rtl_vhdl.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying C:/intelFPGA_lite/20.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vcom -93 -work work {D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:36:09 on Nov 03,2023
+# vcom -reportprogress 300 -93 -work work D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity andgate
+# -- Compiling architecture trivial of andgate
+# -- Compiling entity xorgate
+# -- Compiling architecture trivial of xorgate
+# -- Compiling entity abcgate
+# -- Compiling architecture trivial of abcgate
+# -- Compiling entity Cin_map_G
+# -- Compiling architecture trivial of Cin_map_G
+# -- Compiling entity Half_Adder
+# -- Compiling architecture trivial of Half_Adder
+# -- Compiling entity Full_Adder
+# -- Compiling architecture trivial of Full_Adder
+# End time: 12:36:09 on Nov 03,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -93 -work work {D:/sem5/VLsi/hw4/Assignment4/Assignment4/brentkung.vhd}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:36:09 on Nov 03,2023
+# vcom -reportprogress 300 -93 -work work D:/sem5/VLsi/hw4/Assignment4/Assignment4/brentkung.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity brentkung
+# -- Compiling architecture behave of brentkung
+# End time: 12:36:09 on Nov 03,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -93 -work work {D:/sem5/VLsi/hw4/Assignment4/Assignment4/DUT.vhdl}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:36:09 on Nov 03,2023
+# vcom -reportprogress 300 -93 -work work D:/sem5/VLsi/hw4/Assignment4/Assignment4/DUT.vhdl 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity DUT
+# -- Compiling architecture DutWrap of DUT
+# End time: 12:36:09 on Nov 03,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vcom -93 -work work {D:/sem5/VLsi/hw4/Assignment4/Assignment4/Dadda_MAC.vhdl}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:36:09 on Nov 03,2023
+# vcom -reportprogress 300 -93 -work work D:/sem5/VLsi/hw4/Assignment4/Assignment4/Dadda_MAC.vhdl 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity Dadda_MAC
+# -- Compiling architecture struct of Dadda_MAC
+# End time: 12:36:10 on Nov 03,2023, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# vcom -93 -work work {D:/sem5/VLsi/hw4/Assignment4/Assignment4/Testbench.vhdl}
+# Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:36:10 on Nov 03,2023
+# vcom -reportprogress 300 -93 -work work D:/sem5/VLsi/hw4/Assignment4/Assignment4/Testbench.vhdl 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity Testbench
+# -- Compiling architecture Behave of Testbench
+# End time: 12:36:10 on Nov 03,2023, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L fiftyfivenm -L rtl_work -L work -voptargs="+acc"  Testbench
+# vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L fiftyfivenm -L rtl_work -L work -voptargs=""+acc"" Testbench 
+# Start time: 12:36:10 on Nov 03,2023
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.testbench(behave)
+# Loading work.dut(dutwrap)
+# Loading work.dadda_mac(struct)
+# Loading work.andgate(trivial)
+# Loading work.half_adder(trivial)
+# Loading work.full_adder(trivial)
+# Loading work.brentkung(behave)
+# Loading work.xorgate(trivial)
+# Loading work.cin_map_g(trivial)
+# Loading work.abcgate(trivial)
+# ** Warning: Design size of 10976 statements exceeds ModelSim-Intel FPGA Starter Edition recommended capacity.
+# Expect performance to be adversely affected.
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# ** Error: FAILURE, some tests failed.
+#    Time: 190 ns  Iteration: 0  Instance: /testbench
+# End time: 12:36:24 on Nov 03,2023, Elapsed time: 0:00:14
+# Errors: 1, Warnings: 1

@@ -1,0 +1,6602 @@
+|DUT
+input_vector[0] => Dadda_MAC:add_instance.mac[0]
+input_vector[1] => Dadda_MAC:add_instance.mac[1]
+input_vector[2] => Dadda_MAC:add_instance.mac[2]
+input_vector[3] => Dadda_MAC:add_instance.mac[3]
+input_vector[4] => Dadda_MAC:add_instance.mac[4]
+input_vector[5] => Dadda_MAC:add_instance.mac[5]
+input_vector[6] => Dadda_MAC:add_instance.mac[6]
+input_vector[7] => Dadda_MAC:add_instance.mac[7]
+input_vector[8] => Dadda_MAC:add_instance.mac[8]
+input_vector[9] => Dadda_MAC:add_instance.mac[9]
+input_vector[10] => Dadda_MAC:add_instance.mac[10]
+input_vector[11] => Dadda_MAC:add_instance.mac[11]
+input_vector[12] => Dadda_MAC:add_instance.mac[12]
+input_vector[13] => Dadda_MAC:add_instance.mac[13]
+input_vector[14] => Dadda_MAC:add_instance.mac[14]
+input_vector[15] => Dadda_MAC:add_instance.mac[15]
+input_vector[16] => Dadda_MAC:add_instance.mac[16]
+input_vector[17] => Dadda_MAC:add_instance.mac[17]
+input_vector[18] => Dadda_MAC:add_instance.mac[18]
+input_vector[19] => Dadda_MAC:add_instance.mac[19]
+input_vector[20] => Dadda_MAC:add_instance.mac[20]
+input_vector[21] => Dadda_MAC:add_instance.mac[21]
+input_vector[22] => Dadda_MAC:add_instance.mac[22]
+input_vector[23] => Dadda_MAC:add_instance.mac[23]
+input_vector[24] => Dadda_MAC:add_instance.mac[24]
+input_vector[25] => Dadda_MAC:add_instance.mac[25]
+input_vector[26] => Dadda_MAC:add_instance.mac[26]
+input_vector[27] => Dadda_MAC:add_instance.mac[27]
+input_vector[28] => Dadda_MAC:add_instance.mac[28]
+input_vector[29] => Dadda_MAC:add_instance.mac[29]
+input_vector[30] => Dadda_MAC:add_instance.mac[30]
+input_vector[31] => Dadda_MAC:add_instance.mac[31]
+input_vector[32] => Dadda_MAC:add_instance.b[0]
+input_vector[33] => Dadda_MAC:add_instance.b[1]
+input_vector[34] => Dadda_MAC:add_instance.b[2]
+input_vector[35] => Dadda_MAC:add_instance.b[3]
+input_vector[36] => Dadda_MAC:add_instance.b[4]
+input_vector[37] => Dadda_MAC:add_instance.b[5]
+input_vector[38] => Dadda_MAC:add_instance.b[6]
+input_vector[39] => Dadda_MAC:add_instance.b[7]
+input_vector[40] => Dadda_MAC:add_instance.b[8]
+input_vector[41] => Dadda_MAC:add_instance.b[9]
+input_vector[42] => Dadda_MAC:add_instance.b[10]
+input_vector[43] => Dadda_MAC:add_instance.b[11]
+input_vector[44] => Dadda_MAC:add_instance.b[12]
+input_vector[45] => Dadda_MAC:add_instance.b[13]
+input_vector[46] => Dadda_MAC:add_instance.b[14]
+input_vector[47] => Dadda_MAC:add_instance.b[15]
+input_vector[48] => Dadda_MAC:add_instance.a[0]
+input_vector[49] => Dadda_MAC:add_instance.a[1]
+input_vector[50] => Dadda_MAC:add_instance.a[2]
+input_vector[51] => Dadda_MAC:add_instance.a[3]
+input_vector[52] => Dadda_MAC:add_instance.a[4]
+input_vector[53] => Dadda_MAC:add_instance.a[5]
+input_vector[54] => Dadda_MAC:add_instance.a[6]
+input_vector[55] => Dadda_MAC:add_instance.a[7]
+input_vector[56] => Dadda_MAC:add_instance.a[8]
+input_vector[57] => Dadda_MAC:add_instance.a[9]
+input_vector[58] => Dadda_MAC:add_instance.a[10]
+input_vector[59] => Dadda_MAC:add_instance.a[11]
+input_vector[60] => Dadda_MAC:add_instance.a[12]
+input_vector[61] => Dadda_MAC:add_instance.a[13]
+input_vector[62] => Dadda_MAC:add_instance.a[14]
+input_vector[63] => Dadda_MAC:add_instance.a[15]
+output_vector[0] << Dadda_MAC:add_instance.res[0]
+output_vector[1] << Dadda_MAC:add_instance.res[1]
+output_vector[2] << Dadda_MAC:add_instance.res[2]
+output_vector[3] << Dadda_MAC:add_instance.res[3]
+output_vector[4] << Dadda_MAC:add_instance.res[4]
+output_vector[5] << Dadda_MAC:add_instance.res[5]
+output_vector[6] << Dadda_MAC:add_instance.res[6]
+output_vector[7] << Dadda_MAC:add_instance.res[7]
+output_vector[8] << Dadda_MAC:add_instance.res[8]
+output_vector[9] << Dadda_MAC:add_instance.res[9]
+output_vector[10] << Dadda_MAC:add_instance.res[10]
+output_vector[11] << Dadda_MAC:add_instance.res[11]
+output_vector[12] << Dadda_MAC:add_instance.res[12]
+output_vector[13] << Dadda_MAC:add_instance.res[13]
+output_vector[14] << Dadda_MAC:add_instance.res[14]
+output_vector[15] << Dadda_MAC:add_instance.res[15]
+output_vector[16] << Dadda_MAC:add_instance.res[16]
+output_vector[17] << Dadda_MAC:add_instance.res[17]
+output_vector[18] << Dadda_MAC:add_instance.res[18]
+output_vector[19] << Dadda_MAC:add_instance.res[19]
+output_vector[20] << Dadda_MAC:add_instance.res[20]
+output_vector[21] << Dadda_MAC:add_instance.res[21]
+output_vector[22] << Dadda_MAC:add_instance.res[22]
+output_vector[23] << Dadda_MAC:add_instance.res[23]
+output_vector[24] << Dadda_MAC:add_instance.res[24]
+output_vector[25] << Dadda_MAC:add_instance.res[25]
+output_vector[26] << Dadda_MAC:add_instance.res[26]
+output_vector[27] << Dadda_MAC:add_instance.res[27]
+output_vector[28] << Dadda_MAC:add_instance.res[28]
+output_vector[29] << Dadda_MAC:add_instance.res[29]
+output_vector[30] << Dadda_MAC:add_instance.res[30]
+output_vector[31] << Dadda_MAC:add_instance.res[31]
+output_vector[32] << Dadda_MAC:add_instance.cout
+
+
+|DUT|Dadda_MAC:add_instance
+a[0] => andgate:loop0:0:L00.A
+a[0] => andgate:loop0:0:L100.A
+a[0] => andgate:loop0:0:L20.A
+a[0] => andgate:loop0:0:L30.A
+a[0] => andgate:loop0:0:L40.A
+a[0] => andgate:loop0:0:L50.A
+a[0] => andgate:loop0:0:L60.A
+a[0] => andgate:loop0:0:L70.A
+a[0] => andgate:loop0:0:L80.A
+a[0] => andgate:loop0:0:L90.A
+a[0] => andgate:loop0:0:L1000.A
+a[0] => andgate:loop0:0:L110.A
+a[0] => andgate:loop0:0:L120.A
+a[0] => andgate:loop0:0:L130.A
+a[0] => andgate:loop0:0:L140.A
+a[0] => andgate:loop0:0:L150.A
+a[1] => andgate:loop0:1:L00.A
+a[1] => andgate:loop0:1:L100.A
+a[1] => andgate:loop0:1:L20.A
+a[1] => andgate:loop0:1:L30.A
+a[1] => andgate:loop0:1:L40.A
+a[1] => andgate:loop0:1:L50.A
+a[1] => andgate:loop0:1:L60.A
+a[1] => andgate:loop0:1:L70.A
+a[1] => andgate:loop0:1:L80.A
+a[1] => andgate:loop0:1:L90.A
+a[1] => andgate:loop0:1:L1000.A
+a[1] => andgate:loop0:1:L110.A
+a[1] => andgate:loop0:1:L120.A
+a[1] => andgate:loop0:1:L130.A
+a[1] => andgate:loop0:1:L140.A
+a[1] => andgate:loop0:1:L150.A
+a[2] => andgate:loop0:2:L00.A
+a[2] => andgate:loop0:2:L100.A
+a[2] => andgate:loop0:2:L20.A
+a[2] => andgate:loop0:2:L30.A
+a[2] => andgate:loop0:2:L40.A
+a[2] => andgate:loop0:2:L50.A
+a[2] => andgate:loop0:2:L60.A
+a[2] => andgate:loop0:2:L70.A
+a[2] => andgate:loop0:2:L80.A
+a[2] => andgate:loop0:2:L90.A
+a[2] => andgate:loop0:2:L1000.A
+a[2] => andgate:loop0:2:L110.A
+a[2] => andgate:loop0:2:L120.A
+a[2] => andgate:loop0:2:L130.A
+a[2] => andgate:loop0:2:L140.A
+a[2] => andgate:loop0:2:L150.A
+a[3] => andgate:loop0:3:L00.A
+a[3] => andgate:loop0:3:L100.A
+a[3] => andgate:loop0:3:L20.A
+a[3] => andgate:loop0:3:L30.A
+a[3] => andgate:loop0:3:L40.A
+a[3] => andgate:loop0:3:L50.A
+a[3] => andgate:loop0:3:L60.A
+a[3] => andgate:loop0:3:L70.A
+a[3] => andgate:loop0:3:L80.A
+a[3] => andgate:loop0:3:L90.A
+a[3] => andgate:loop0:3:L1000.A
+a[3] => andgate:loop0:3:L110.A
+a[3] => andgate:loop0:3:L120.A
+a[3] => andgate:loop0:3:L130.A
+a[3] => andgate:loop0:3:L140.A
+a[3] => andgate:loop0:3:L150.A
+a[4] => andgate:loop0:4:L00.A
+a[4] => andgate:loop0:4:L100.A
+a[4] => andgate:loop0:4:L20.A
+a[4] => andgate:loop0:4:L30.A
+a[4] => andgate:loop0:4:L40.A
+a[4] => andgate:loop0:4:L50.A
+a[4] => andgate:loop0:4:L60.A
+a[4] => andgate:loop0:4:L70.A
+a[4] => andgate:loop0:4:L80.A
+a[4] => andgate:loop0:4:L90.A
+a[4] => andgate:loop0:4:L1000.A
+a[4] => andgate:loop0:4:L110.A
+a[4] => andgate:loop0:4:L120.A
+a[4] => andgate:loop0:4:L130.A
+a[4] => andgate:loop0:4:L140.A
+a[4] => andgate:loop0:4:L150.A
+a[5] => andgate:loop0:5:L00.A
+a[5] => andgate:loop0:5:L100.A
+a[5] => andgate:loop0:5:L20.A
+a[5] => andgate:loop0:5:L30.A
+a[5] => andgate:loop0:5:L40.A
+a[5] => andgate:loop0:5:L50.A
+a[5] => andgate:loop0:5:L60.A
+a[5] => andgate:loop0:5:L70.A
+a[5] => andgate:loop0:5:L80.A
+a[5] => andgate:loop0:5:L90.A
+a[5] => andgate:loop0:5:L1000.A
+a[5] => andgate:loop0:5:L110.A
+a[5] => andgate:loop0:5:L120.A
+a[5] => andgate:loop0:5:L130.A
+a[5] => andgate:loop0:5:L140.A
+a[5] => andgate:loop0:5:L150.A
+a[6] => andgate:loop0:6:L00.A
+a[6] => andgate:loop0:6:L100.A
+a[6] => andgate:loop0:6:L20.A
+a[6] => andgate:loop0:6:L30.A
+a[6] => andgate:loop0:6:L40.A
+a[6] => andgate:loop0:6:L50.A
+a[6] => andgate:loop0:6:L60.A
+a[6] => andgate:loop0:6:L70.A
+a[6] => andgate:loop0:6:L80.A
+a[6] => andgate:loop0:6:L90.A
+a[6] => andgate:loop0:6:L1000.A
+a[6] => andgate:loop0:6:L110.A
+a[6] => andgate:loop0:6:L120.A
+a[6] => andgate:loop0:6:L130.A
+a[6] => andgate:loop0:6:L140.A
+a[6] => andgate:loop0:6:L150.A
+a[7] => andgate:loop0:7:L00.A
+a[7] => andgate:loop0:7:L100.A
+a[7] => andgate:loop0:7:L20.A
+a[7] => andgate:loop0:7:L30.A
+a[7] => andgate:loop0:7:L40.A
+a[7] => andgate:loop0:7:L50.A
+a[7] => andgate:loop0:7:L60.A
+a[7] => andgate:loop0:7:L70.A
+a[7] => andgate:loop0:7:L80.A
+a[7] => andgate:loop0:7:L90.A
+a[7] => andgate:loop0:7:L1000.A
+a[7] => andgate:loop0:7:L110.A
+a[7] => andgate:loop0:7:L120.A
+a[7] => andgate:loop0:7:L130.A
+a[7] => andgate:loop0:7:L140.A
+a[7] => andgate:loop0:7:L150.A
+a[8] => andgate:loop0:8:L00.A
+a[8] => andgate:loop0:8:L100.A
+a[8] => andgate:loop0:8:L20.A
+a[8] => andgate:loop0:8:L30.A
+a[8] => andgate:loop0:8:L40.A
+a[8] => andgate:loop0:8:L50.A
+a[8] => andgate:loop0:8:L60.A
+a[8] => andgate:loop0:8:L70.A
+a[8] => andgate:loop0:8:L80.A
+a[8] => andgate:loop0:8:L90.A
+a[8] => andgate:loop0:8:L1000.A
+a[8] => andgate:loop0:8:L110.A
+a[8] => andgate:loop0:8:L120.A
+a[8] => andgate:loop0:8:L130.A
+a[8] => andgate:loop0:8:L140.A
+a[8] => andgate:loop0:8:L150.A
+a[9] => andgate:loop0:9:L00.A
+a[9] => andgate:loop0:9:L100.A
+a[9] => andgate:loop0:9:L20.A
+a[9] => andgate:loop0:9:L30.A
+a[9] => andgate:loop0:9:L40.A
+a[9] => andgate:loop0:9:L50.A
+a[9] => andgate:loop0:9:L60.A
+a[9] => andgate:loop0:9:L70.A
+a[9] => andgate:loop0:9:L80.A
+a[9] => andgate:loop0:9:L90.A
+a[9] => andgate:loop0:9:L1000.A
+a[9] => andgate:loop0:9:L110.A
+a[9] => andgate:loop0:9:L120.A
+a[9] => andgate:loop0:9:L130.A
+a[9] => andgate:loop0:9:L140.A
+a[9] => andgate:loop0:9:L150.A
+a[10] => andgate:loop0:10:L00.A
+a[10] => andgate:loop0:10:L100.A
+a[10] => andgate:loop0:10:L20.A
+a[10] => andgate:loop0:10:L30.A
+a[10] => andgate:loop0:10:L40.A
+a[10] => andgate:loop0:10:L50.A
+a[10] => andgate:loop0:10:L60.A
+a[10] => andgate:loop0:10:L70.A
+a[10] => andgate:loop0:10:L80.A
+a[10] => andgate:loop0:10:L90.A
+a[10] => andgate:loop0:10:L1000.A
+a[10] => andgate:loop0:10:L110.A
+a[10] => andgate:loop0:10:L120.A
+a[10] => andgate:loop0:10:L130.A
+a[10] => andgate:loop0:10:L140.A
+a[10] => andgate:loop0:10:L150.A
+a[11] => andgate:loop0:11:L00.A
+a[11] => andgate:loop0:11:L100.A
+a[11] => andgate:loop0:11:L20.A
+a[11] => andgate:loop0:11:L30.A
+a[11] => andgate:loop0:11:L40.A
+a[11] => andgate:loop0:11:L50.A
+a[11] => andgate:loop0:11:L60.A
+a[11] => andgate:loop0:11:L70.A
+a[11] => andgate:loop0:11:L80.A
+a[11] => andgate:loop0:11:L90.A
+a[11] => andgate:loop0:11:L1000.A
+a[11] => andgate:loop0:11:L110.A
+a[11] => andgate:loop0:11:L120.A
+a[11] => andgate:loop0:11:L130.A
+a[11] => andgate:loop0:11:L140.A
+a[11] => andgate:loop0:11:L150.A
+a[12] => andgate:loop0:12:L00.A
+a[12] => andgate:loop0:12:L100.A
+a[12] => andgate:loop0:12:L20.A
+a[12] => andgate:loop0:12:L30.A
+a[12] => andgate:loop0:12:L40.A
+a[12] => andgate:loop0:12:L50.A
+a[12] => andgate:loop0:12:L60.A
+a[12] => andgate:loop0:12:L70.A
+a[12] => andgate:loop0:12:L80.A
+a[12] => andgate:loop0:12:L90.A
+a[12] => andgate:loop0:12:L1000.A
+a[12] => andgate:loop0:12:L110.A
+a[12] => andgate:loop0:12:L120.A
+a[12] => andgate:loop0:12:L130.A
+a[12] => andgate:loop0:12:L140.A
+a[12] => andgate:loop0:12:L150.A
+a[13] => andgate:loop0:13:L00.A
+a[13] => andgate:loop0:13:L100.A
+a[13] => andgate:loop0:13:L20.A
+a[13] => andgate:loop0:13:L30.A
+a[13] => andgate:loop0:13:L40.A
+a[13] => andgate:loop0:13:L50.A
+a[13] => andgate:loop0:13:L60.A
+a[13] => andgate:loop0:13:L70.A
+a[13] => andgate:loop0:13:L80.A
+a[13] => andgate:loop0:13:L90.A
+a[13] => andgate:loop0:13:L1000.A
+a[13] => andgate:loop0:13:L110.A
+a[13] => andgate:loop0:13:L120.A
+a[13] => andgate:loop0:13:L130.A
+a[13] => andgate:loop0:13:L140.A
+a[13] => andgate:loop0:13:L150.A
+a[14] => andgate:loop0:14:L00.A
+a[14] => andgate:loop0:14:L100.A
+a[14] => andgate:loop0:14:L20.A
+a[14] => andgate:loop0:14:L30.A
+a[14] => andgate:loop0:14:L40.A
+a[14] => andgate:loop0:14:L50.A
+a[14] => andgate:loop0:14:L60.A
+a[14] => andgate:loop0:14:L70.A
+a[14] => andgate:loop0:14:L80.A
+a[14] => andgate:loop0:14:L90.A
+a[14] => andgate:loop0:14:L1000.A
+a[14] => andgate:loop0:14:L110.A
+a[14] => andgate:loop0:14:L120.A
+a[14] => andgate:loop0:14:L130.A
+a[14] => andgate:loop0:14:L140.A
+a[14] => andgate:loop0:14:L150.A
+a[15] => andgate:loop0:15:L00.A
+a[15] => andgate:loop0:15:L100.A
+a[15] => andgate:loop0:15:L20.A
+a[15] => andgate:loop0:15:L30.A
+a[15] => andgate:loop0:15:L40.A
+a[15] => andgate:loop0:15:L50.A
+a[15] => andgate:loop0:15:L60.A
+a[15] => andgate:loop0:15:L70.A
+a[15] => andgate:loop0:15:L80.A
+a[15] => andgate:loop0:15:L90.A
+a[15] => andgate:loop0:15:L1000.A
+a[15] => andgate:loop0:15:L110.A
+a[15] => andgate:loop0:15:L120.A
+a[15] => andgate:loop0:15:L130.A
+a[15] => andgate:loop0:15:L140.A
+a[15] => andgate:loop0:15:L150.A
+b[0] => andgate:loop0:0:L00.B
+b[0] => andgate:loop0:1:L00.B
+b[0] => andgate:loop0:2:L00.B
+b[0] => andgate:loop0:3:L00.B
+b[0] => andgate:loop0:4:L00.B
+b[0] => andgate:loop0:5:L00.B
+b[0] => andgate:loop0:6:L00.B
+b[0] => andgate:loop0:7:L00.B
+b[0] => andgate:loop0:8:L00.B
+b[0] => andgate:loop0:9:L00.B
+b[0] => andgate:loop0:10:L00.B
+b[0] => andgate:loop0:11:L00.B
+b[0] => andgate:loop0:12:L00.B
+b[0] => andgate:loop0:13:L00.B
+b[0] => andgate:loop0:14:L00.B
+b[0] => andgate:loop0:15:L00.B
+b[1] => andgate:loop0:0:L100.B
+b[1] => andgate:loop0:1:L100.B
+b[1] => andgate:loop0:2:L100.B
+b[1] => andgate:loop0:3:L100.B
+b[1] => andgate:loop0:4:L100.B
+b[1] => andgate:loop0:5:L100.B
+b[1] => andgate:loop0:6:L100.B
+b[1] => andgate:loop0:7:L100.B
+b[1] => andgate:loop0:8:L100.B
+b[1] => andgate:loop0:9:L100.B
+b[1] => andgate:loop0:10:L100.B
+b[1] => andgate:loop0:11:L100.B
+b[1] => andgate:loop0:12:L100.B
+b[1] => andgate:loop0:13:L100.B
+b[1] => andgate:loop0:14:L100.B
+b[1] => andgate:loop0:15:L100.B
+b[2] => andgate:loop0:0:L20.B
+b[2] => andgate:loop0:1:L20.B
+b[2] => andgate:loop0:2:L20.B
+b[2] => andgate:loop0:3:L20.B
+b[2] => andgate:loop0:4:L20.B
+b[2] => andgate:loop0:5:L20.B
+b[2] => andgate:loop0:6:L20.B
+b[2] => andgate:loop0:7:L20.B
+b[2] => andgate:loop0:8:L20.B
+b[2] => andgate:loop0:9:L20.B
+b[2] => andgate:loop0:10:L20.B
+b[2] => andgate:loop0:11:L20.B
+b[2] => andgate:loop0:12:L20.B
+b[2] => andgate:loop0:13:L20.B
+b[2] => andgate:loop0:14:L20.B
+b[2] => andgate:loop0:15:L20.B
+b[3] => andgate:loop0:0:L30.B
+b[3] => andgate:loop0:1:L30.B
+b[3] => andgate:loop0:2:L30.B
+b[3] => andgate:loop0:3:L30.B
+b[3] => andgate:loop0:4:L30.B
+b[3] => andgate:loop0:5:L30.B
+b[3] => andgate:loop0:6:L30.B
+b[3] => andgate:loop0:7:L30.B
+b[3] => andgate:loop0:8:L30.B
+b[3] => andgate:loop0:9:L30.B
+b[3] => andgate:loop0:10:L30.B
+b[3] => andgate:loop0:11:L30.B
+b[3] => andgate:loop0:12:L30.B
+b[3] => andgate:loop0:13:L30.B
+b[3] => andgate:loop0:14:L30.B
+b[3] => andgate:loop0:15:L30.B
+b[4] => andgate:loop0:0:L40.B
+b[4] => andgate:loop0:1:L40.B
+b[4] => andgate:loop0:2:L40.B
+b[4] => andgate:loop0:3:L40.B
+b[4] => andgate:loop0:4:L40.B
+b[4] => andgate:loop0:5:L40.B
+b[4] => andgate:loop0:6:L40.B
+b[4] => andgate:loop0:7:L40.B
+b[4] => andgate:loop0:8:L40.B
+b[4] => andgate:loop0:9:L40.B
+b[4] => andgate:loop0:10:L40.B
+b[4] => andgate:loop0:11:L40.B
+b[4] => andgate:loop0:12:L40.B
+b[4] => andgate:loop0:13:L40.B
+b[4] => andgate:loop0:14:L40.B
+b[4] => andgate:loop0:15:L40.B
+b[5] => andgate:loop0:0:L50.B
+b[5] => andgate:loop0:1:L50.B
+b[5] => andgate:loop0:2:L50.B
+b[5] => andgate:loop0:3:L50.B
+b[5] => andgate:loop0:4:L50.B
+b[5] => andgate:loop0:5:L50.B
+b[5] => andgate:loop0:6:L50.B
+b[5] => andgate:loop0:7:L50.B
+b[5] => andgate:loop0:8:L50.B
+b[5] => andgate:loop0:9:L50.B
+b[5] => andgate:loop0:10:L50.B
+b[5] => andgate:loop0:11:L50.B
+b[5] => andgate:loop0:12:L50.B
+b[5] => andgate:loop0:13:L50.B
+b[5] => andgate:loop0:14:L50.B
+b[5] => andgate:loop0:15:L50.B
+b[6] => andgate:loop0:0:L60.B
+b[6] => andgate:loop0:1:L60.B
+b[6] => andgate:loop0:2:L60.B
+b[6] => andgate:loop0:3:L60.B
+b[6] => andgate:loop0:4:L60.B
+b[6] => andgate:loop0:5:L60.B
+b[6] => andgate:loop0:6:L60.B
+b[6] => andgate:loop0:7:L60.B
+b[6] => andgate:loop0:8:L60.B
+b[6] => andgate:loop0:9:L60.B
+b[6] => andgate:loop0:10:L60.B
+b[6] => andgate:loop0:11:L60.B
+b[6] => andgate:loop0:12:L60.B
+b[6] => andgate:loop0:13:L60.B
+b[6] => andgate:loop0:14:L60.B
+b[6] => andgate:loop0:15:L60.B
+b[7] => andgate:loop0:0:L70.B
+b[7] => andgate:loop0:1:L70.B
+b[7] => andgate:loop0:2:L70.B
+b[7] => andgate:loop0:3:L70.B
+b[7] => andgate:loop0:4:L70.B
+b[7] => andgate:loop0:5:L70.B
+b[7] => andgate:loop0:6:L70.B
+b[7] => andgate:loop0:7:L70.B
+b[7] => andgate:loop0:8:L70.B
+b[7] => andgate:loop0:9:L70.B
+b[7] => andgate:loop0:10:L70.B
+b[7] => andgate:loop0:11:L70.B
+b[7] => andgate:loop0:12:L70.B
+b[7] => andgate:loop0:13:L70.B
+b[7] => andgate:loop0:14:L70.B
+b[7] => andgate:loop0:15:L70.B
+b[8] => andgate:loop0:0:L80.B
+b[8] => andgate:loop0:1:L80.B
+b[8] => andgate:loop0:2:L80.B
+b[8] => andgate:loop0:3:L80.B
+b[8] => andgate:loop0:4:L80.B
+b[8] => andgate:loop0:5:L80.B
+b[8] => andgate:loop0:6:L80.B
+b[8] => andgate:loop0:7:L80.B
+b[8] => andgate:loop0:8:L80.B
+b[8] => andgate:loop0:9:L80.B
+b[8] => andgate:loop0:10:L80.B
+b[8] => andgate:loop0:11:L80.B
+b[8] => andgate:loop0:12:L80.B
+b[8] => andgate:loop0:13:L80.B
+b[8] => andgate:loop0:14:L80.B
+b[8] => andgate:loop0:15:L80.B
+b[9] => andgate:loop0:0:L90.B
+b[9] => andgate:loop0:1:L90.B
+b[9] => andgate:loop0:2:L90.B
+b[9] => andgate:loop0:3:L90.B
+b[9] => andgate:loop0:4:L90.B
+b[9] => andgate:loop0:5:L90.B
+b[9] => andgate:loop0:6:L90.B
+b[9] => andgate:loop0:7:L90.B
+b[9] => andgate:loop0:8:L90.B
+b[9] => andgate:loop0:9:L90.B
+b[9] => andgate:loop0:10:L90.B
+b[9] => andgate:loop0:11:L90.B
+b[9] => andgate:loop0:12:L90.B
+b[9] => andgate:loop0:13:L90.B
+b[9] => andgate:loop0:14:L90.B
+b[9] => andgate:loop0:15:L90.B
+b[10] => andgate:loop0:0:L1000.B
+b[10] => andgate:loop0:1:L1000.B
+b[10] => andgate:loop0:2:L1000.B
+b[10] => andgate:loop0:3:L1000.B
+b[10] => andgate:loop0:4:L1000.B
+b[10] => andgate:loop0:5:L1000.B
+b[10] => andgate:loop0:6:L1000.B
+b[10] => andgate:loop0:7:L1000.B
+b[10] => andgate:loop0:8:L1000.B
+b[10] => andgate:loop0:9:L1000.B
+b[10] => andgate:loop0:10:L1000.B
+b[10] => andgate:loop0:11:L1000.B
+b[10] => andgate:loop0:12:L1000.B
+b[10] => andgate:loop0:13:L1000.B
+b[10] => andgate:loop0:14:L1000.B
+b[10] => andgate:loop0:15:L1000.B
+b[11] => andgate:loop0:0:L110.B
+b[11] => andgate:loop0:1:L110.B
+b[11] => andgate:loop0:2:L110.B
+b[11] => andgate:loop0:3:L110.B
+b[11] => andgate:loop0:4:L110.B
+b[11] => andgate:loop0:5:L110.B
+b[11] => andgate:loop0:6:L110.B
+b[11] => andgate:loop0:7:L110.B
+b[11] => andgate:loop0:8:L110.B
+b[11] => andgate:loop0:9:L110.B
+b[11] => andgate:loop0:10:L110.B
+b[11] => andgate:loop0:11:L110.B
+b[11] => andgate:loop0:12:L110.B
+b[11] => andgate:loop0:13:L110.B
+b[11] => andgate:loop0:14:L110.B
+b[11] => andgate:loop0:15:L110.B
+b[12] => andgate:loop0:0:L120.B
+b[12] => andgate:loop0:1:L120.B
+b[12] => andgate:loop0:2:L120.B
+b[12] => andgate:loop0:3:L120.B
+b[12] => andgate:loop0:4:L120.B
+b[12] => andgate:loop0:5:L120.B
+b[12] => andgate:loop0:6:L120.B
+b[12] => andgate:loop0:7:L120.B
+b[12] => andgate:loop0:8:L120.B
+b[12] => andgate:loop0:9:L120.B
+b[12] => andgate:loop0:10:L120.B
+b[12] => andgate:loop0:11:L120.B
+b[12] => andgate:loop0:12:L120.B
+b[12] => andgate:loop0:13:L120.B
+b[12] => andgate:loop0:14:L120.B
+b[12] => andgate:loop0:15:L120.B
+b[13] => andgate:loop0:0:L130.B
+b[13] => andgate:loop0:1:L130.B
+b[13] => andgate:loop0:2:L130.B
+b[13] => andgate:loop0:3:L130.B
+b[13] => andgate:loop0:4:L130.B
+b[13] => andgate:loop0:5:L130.B
+b[13] => andgate:loop0:6:L130.B
+b[13] => andgate:loop0:7:L130.B
+b[13] => andgate:loop0:8:L130.B
+b[13] => andgate:loop0:9:L130.B
+b[13] => andgate:loop0:10:L130.B
+b[13] => andgate:loop0:11:L130.B
+b[13] => andgate:loop0:12:L130.B
+b[13] => andgate:loop0:13:L130.B
+b[13] => andgate:loop0:14:L130.B
+b[13] => andgate:loop0:15:L130.B
+b[14] => andgate:loop0:0:L140.B
+b[14] => andgate:loop0:1:L140.B
+b[14] => andgate:loop0:2:L140.B
+b[14] => andgate:loop0:3:L140.B
+b[14] => andgate:loop0:4:L140.B
+b[14] => andgate:loop0:5:L140.B
+b[14] => andgate:loop0:6:L140.B
+b[14] => andgate:loop0:7:L140.B
+b[14] => andgate:loop0:8:L140.B
+b[14] => andgate:loop0:9:L140.B
+b[14] => andgate:loop0:10:L140.B
+b[14] => andgate:loop0:11:L140.B
+b[14] => andgate:loop0:12:L140.B
+b[14] => andgate:loop0:13:L140.B
+b[14] => andgate:loop0:14:L140.B
+b[14] => andgate:loop0:15:L140.B
+b[15] => andgate:loop0:0:L150.B
+b[15] => andgate:loop0:1:L150.B
+b[15] => andgate:loop0:2:L150.B
+b[15] => andgate:loop0:3:L150.B
+b[15] => andgate:loop0:4:L150.B
+b[15] => andgate:loop0:5:L150.B
+b[15] => andgate:loop0:6:L150.B
+b[15] => andgate:loop0:7:L150.B
+b[15] => andgate:loop0:8:L150.B
+b[15] => andgate:loop0:9:L150.B
+b[15] => andgate:loop0:10:L150.B
+b[15] => andgate:loop0:11:L150.B
+b[15] => andgate:loop0:12:L150.B
+b[15] => andgate:loop0:13:L150.B
+b[15] => andgate:loop0:14:L150.B
+b[15] => andgate:loop0:15:L150.B
+mac[0] => brentkung:bk1.a[0]
+mac[1] => Half_Adder:ha15.A
+mac[2] => Half_Adder:ha14.A
+mac[3] => Half_Adder:ha12.A
+mac[4] => Half_Adder:ha13.A
+mac[5] => Half_Adder:ha7.A
+mac[6] => Half_Adder:ha8.A
+mac[7] => Half_Adder:ha9.A
+mac[8] => Half_Adder:ha5.A
+mac[9] => Half_Adder:ha10.A
+mac[10] => Full_Adder:fa17.A
+mac[11] => Full_Adder:fa20.A
+mac[12] => Half_Adder:ha0.A
+mac[13] => Full_Adder:fa0.A
+mac[14] => Full_Adder:fa1.A
+mac[15] => Full_Adder:fa3.A
+mac[16] => Full_Adder:fa6.A
+mac[17] => Full_Adder:fa9.A
+mac[18] => Full_Adder:fa12.A
+mac[19] => Full_Adder:fa14.A
+mac[20] => Full_Adder:fa56.A
+mac[21] => Full_Adder:fa60.A
+mac[22] => Full_Adder:fa63.A
+mac[23] => Full_Adder:fa65.A
+mac[24] => Full_Adder:fa114.A
+mac[25] => Full_Adder:fa117.A
+mac[26] => Full_Adder:fa119.A
+mac[27] => Full_Adder:fa165.A
+mac[28] => Full_Adder:fa167.A
+mac[29] => Full_Adder:fa194.A
+mac[30] => Full_Adder:fa223.A
+mac[31] => ~NO_FANOUT~
+res[0] <= brentkung:bk1.s[0]
+res[1] <= brentkung:bk1.s[1]
+res[2] <= brentkung:bk1.s[2]
+res[3] <= brentkung:bk1.s[3]
+res[4] <= brentkung:bk1.s[4]
+res[5] <= brentkung:bk1.s[5]
+res[6] <= brentkung:bk1.s[6]
+res[7] <= brentkung:bk1.s[7]
+res[8] <= brentkung:bk1.s[8]
+res[9] <= brentkung:bk1.s[9]
+res[10] <= brentkung:bk1.s[10]
+res[11] <= brentkung:bk1.s[11]
+res[12] <= brentkung:bk1.s[12]
+res[13] <= brentkung:bk1.s[13]
+res[14] <= brentkung:bk1.s[14]
+res[15] <= brentkung:bk1.s[15]
+res[16] <= brentkung:bk1.s[16]
+res[17] <= brentkung:bk1.s[17]
+res[18] <= brentkung:bk1.s[18]
+res[19] <= brentkung:bk1.s[19]
+res[20] <= brentkung:bk1.s[20]
+res[21] <= brentkung:bk1.s[21]
+res[22] <= brentkung:bk1.s[22]
+res[23] <= brentkung:bk1.s[23]
+res[24] <= brentkung:bk1.s[24]
+res[25] <= brentkung:bk1.s[25]
+res[26] <= brentkung:bk1.s[26]
+res[27] <= brentkung:bk1.s[27]
+res[28] <= brentkung:bk1.s[28]
+res[29] <= brentkung:bk1.s[29]
+res[30] <= brentkung:bk1.s[30]
+res[31] <= brentkung:bk1.s[31]
+cout <= brentkung:bk1.cout
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:0:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:1:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:2:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:3:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:4:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:5:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:6:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:7:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:8:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:9:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:10:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:11:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:12:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:13:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:14:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L00
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L100
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L30
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L40
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L50
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L60
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L70
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L80
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L90
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L1000
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L110
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L120
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L130
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L140
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|andgate:\loop0:15:L150
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha0
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa0
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha1
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa1
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa2
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha2
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa3
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa4
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa5
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha3
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa6
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa7
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa8
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha4
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa9
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa10
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa11
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa12
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa13
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa14
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha5
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa15
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha10
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa17
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa18
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha6
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa20
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa21
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa22
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha11
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa24
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa25
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa26
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa27
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa28
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa29
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa30
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa31
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa32
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa33
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa34
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa35
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa36
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa37
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa38
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa39
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa40
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa41
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa42
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa43
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa44
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa45
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa46
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa47
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa48
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa49
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa50
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa51
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa52
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa53
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa54
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa55
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa56
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa57
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa58
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa59
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa60
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa61
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa62
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa63
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa64
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa65
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha7
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha8
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa66
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha9
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa67
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa68
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa69
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa70
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa71
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa72
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa73
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa16
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa19
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa23
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa74
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa75
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa76
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa77
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa78
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa79
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa80
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa81
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa82
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa83
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa84
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa85
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa86
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa87
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa88
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa89
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa90
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa91
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa92
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa93
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa94
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa95
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa96
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa97
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa98
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa99
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa100
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa101
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa102
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa103
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa104
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa105
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa106
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa107
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa108
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa109
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa110
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa111
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa112
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa113
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa114
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa115
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa116
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa117
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa118
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa119
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha12
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha13
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa120
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa121
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa122
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa123
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa124
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa125
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa126
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa127
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa128
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa129
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa130
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa131
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa132
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa133
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa134
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa135
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa136
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa137
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa138
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa139
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa140
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa141
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa142
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa143
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa144
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa145
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa146
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa147
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa148
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa149
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa150
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa151
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa152
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa153
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa154
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa155
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa156
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa157
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa158
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa159
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa160
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa161
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa162
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa163
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa164
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa165
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa166
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa167
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha14
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa168
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa169
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa170
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa171
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa172
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa173
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa174
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa175
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa176
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa177
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa178
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa179
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa180
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa181
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa182
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa183
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa184
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa185
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa186
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa187
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa188
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa189
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa190
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa191
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa192
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa193
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa194
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Half_Adder:ha15
+A => Sum.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa195
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa196
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa197
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa198
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa199
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa200
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa201
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa202
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa203
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa204
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa205
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa206
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa207
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa208
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa209
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa210
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa211
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa212
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa213
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa214
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa215
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa216
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa217
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa218
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa219
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa220
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa221
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa222
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|Full_Adder:fa223
+A => Sum.IN0
+A => Cout.IN0
+A => Cout.IN0
+B => Sum.IN1
+B => Cout.IN1
+B => Cout.IN1
+Cin => Sum.IN1
+Cin => Cout.IN1
+Sum <= Sum.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1
+a[0] => xorgate:xor_gates:0:xor_i.A
+a[0] => Cin_map_G:Cin_map_G_1.A
+a[1] => xorgate:xor_gates:1:xor_i.A
+a[1] => andgate:and_gates:1:and_i.A
+a[2] => xorgate:xor_gates:2:xor_i.A
+a[2] => andgate:and_gates:2:and_i.A
+a[3] => xorgate:xor_gates:3:xor_i.A
+a[3] => andgate:and_gates:3:and_i.A
+a[4] => xorgate:xor_gates:4:xor_i.A
+a[4] => andgate:and_gates:4:and_i.A
+a[5] => xorgate:xor_gates:5:xor_i.A
+a[5] => andgate:and_gates:5:and_i.A
+a[6] => xorgate:xor_gates:6:xor_i.A
+a[6] => andgate:and_gates:6:and_i.A
+a[7] => xorgate:xor_gates:7:xor_i.A
+a[7] => andgate:and_gates:7:and_i.A
+a[8] => xorgate:xor_gates:8:xor_i.A
+a[8] => andgate:and_gates:8:and_i.A
+a[9] => xorgate:xor_gates:9:xor_i.A
+a[9] => andgate:and_gates:9:and_i.A
+a[10] => xorgate:xor_gates:10:xor_i.A
+a[10] => andgate:and_gates:10:and_i.A
+a[11] => xorgate:xor_gates:11:xor_i.A
+a[11] => andgate:and_gates:11:and_i.A
+a[12] => xorgate:xor_gates:12:xor_i.A
+a[12] => andgate:and_gates:12:and_i.A
+a[13] => xorgate:xor_gates:13:xor_i.A
+a[13] => andgate:and_gates:13:and_i.A
+a[14] => xorgate:xor_gates:14:xor_i.A
+a[14] => andgate:and_gates:14:and_i.A
+a[15] => xorgate:xor_gates:15:xor_i.A
+a[15] => andgate:and_gates:15:and_i.A
+a[16] => xorgate:xor_gates:16:xor_i.A
+a[16] => andgate:and_gates:16:and_i.A
+a[17] => xorgate:xor_gates:17:xor_i.A
+a[17] => andgate:and_gates:17:and_i.A
+a[18] => xorgate:xor_gates:18:xor_i.A
+a[18] => andgate:and_gates:18:and_i.A
+a[19] => xorgate:xor_gates:19:xor_i.A
+a[19] => andgate:and_gates:19:and_i.A
+a[20] => xorgate:xor_gates:20:xor_i.A
+a[20] => andgate:and_gates:20:and_i.A
+a[21] => xorgate:xor_gates:21:xor_i.A
+a[21] => andgate:and_gates:21:and_i.A
+a[22] => xorgate:xor_gates:22:xor_i.A
+a[22] => andgate:and_gates:22:and_i.A
+a[23] => xorgate:xor_gates:23:xor_i.A
+a[23] => andgate:and_gates:23:and_i.A
+a[24] => xorgate:xor_gates:24:xor_i.A
+a[24] => andgate:and_gates:24:and_i.A
+a[25] => xorgate:xor_gates:25:xor_i.A
+a[25] => andgate:and_gates:25:and_i.A
+a[26] => xorgate:xor_gates:26:xor_i.A
+a[26] => andgate:and_gates:26:and_i.A
+a[27] => xorgate:xor_gates:27:xor_i.A
+a[27] => andgate:and_gates:27:and_i.A
+a[28] => xorgate:xor_gates:28:xor_i.A
+a[28] => andgate:and_gates:28:and_i.A
+a[29] => xorgate:xor_gates:29:xor_i.A
+a[29] => andgate:and_gates:29:and_i.A
+a[30] => xorgate:xor_gates:30:xor_i.A
+a[30] => andgate:and_gates:30:and_i.A
+a[31] => xorgate:xor_gates:31:xor_i.A
+a[31] => andgate:and_gates:31:and_i.A
+b[0] => xorgate:xor_gates:0:xor_i.B
+b[0] => Cin_map_G:Cin_map_G_1.B
+b[1] => xorgate:xor_gates:1:xor_i.B
+b[1] => andgate:and_gates:1:and_i.B
+b[2] => xorgate:xor_gates:2:xor_i.B
+b[2] => andgate:and_gates:2:and_i.B
+b[3] => xorgate:xor_gates:3:xor_i.B
+b[3] => andgate:and_gates:3:and_i.B
+b[4] => xorgate:xor_gates:4:xor_i.B
+b[4] => andgate:and_gates:4:and_i.B
+b[5] => xorgate:xor_gates:5:xor_i.B
+b[5] => andgate:and_gates:5:and_i.B
+b[6] => xorgate:xor_gates:6:xor_i.B
+b[6] => andgate:and_gates:6:and_i.B
+b[7] => xorgate:xor_gates:7:xor_i.B
+b[7] => andgate:and_gates:7:and_i.B
+b[8] => xorgate:xor_gates:8:xor_i.B
+b[8] => andgate:and_gates:8:and_i.B
+b[9] => xorgate:xor_gates:9:xor_i.B
+b[9] => andgate:and_gates:9:and_i.B
+b[10] => xorgate:xor_gates:10:xor_i.B
+b[10] => andgate:and_gates:10:and_i.B
+b[11] => xorgate:xor_gates:11:xor_i.B
+b[11] => andgate:and_gates:11:and_i.B
+b[12] => xorgate:xor_gates:12:xor_i.B
+b[12] => andgate:and_gates:12:and_i.B
+b[13] => xorgate:xor_gates:13:xor_i.B
+b[13] => andgate:and_gates:13:and_i.B
+b[14] => xorgate:xor_gates:14:xor_i.B
+b[14] => andgate:and_gates:14:and_i.B
+b[15] => xorgate:xor_gates:15:xor_i.B
+b[15] => andgate:and_gates:15:and_i.B
+b[16] => xorgate:xor_gates:16:xor_i.B
+b[16] => andgate:and_gates:16:and_i.B
+b[17] => xorgate:xor_gates:17:xor_i.B
+b[17] => andgate:and_gates:17:and_i.B
+b[18] => xorgate:xor_gates:18:xor_i.B
+b[18] => andgate:and_gates:18:and_i.B
+b[19] => xorgate:xor_gates:19:xor_i.B
+b[19] => andgate:and_gates:19:and_i.B
+b[20] => xorgate:xor_gates:20:xor_i.B
+b[20] => andgate:and_gates:20:and_i.B
+b[21] => xorgate:xor_gates:21:xor_i.B
+b[21] => andgate:and_gates:21:and_i.B
+b[22] => xorgate:xor_gates:22:xor_i.B
+b[22] => andgate:and_gates:22:and_i.B
+b[23] => xorgate:xor_gates:23:xor_i.B
+b[23] => andgate:and_gates:23:and_i.B
+b[24] => xorgate:xor_gates:24:xor_i.B
+b[24] => andgate:and_gates:24:and_i.B
+b[25] => xorgate:xor_gates:25:xor_i.B
+b[25] => andgate:and_gates:25:and_i.B
+b[26] => xorgate:xor_gates:26:xor_i.B
+b[26] => andgate:and_gates:26:and_i.B
+b[27] => xorgate:xor_gates:27:xor_i.B
+b[27] => andgate:and_gates:27:and_i.B
+b[28] => xorgate:xor_gates:28:xor_i.B
+b[28] => andgate:and_gates:28:and_i.B
+b[29] => xorgate:xor_gates:29:xor_i.B
+b[29] => andgate:and_gates:29:and_i.B
+b[30] => xorgate:xor_gates:30:xor_i.B
+b[30] => andgate:and_gates:30:and_i.B
+b[31] => xorgate:xor_gates:31:xor_i.B
+b[31] => andgate:and_gates:31:and_i.B
+s[0] <= xorgate:sumxors:0:sum_xor_i.uneq
+s[1] <= xorgate:sumxors:1:sum_xor_i.uneq
+s[2] <= xorgate:sumxors:2:sum_xor_i.uneq
+s[3] <= xorgate:sumxors:3:sum_xor_i.uneq
+s[4] <= xorgate:sumxors:4:sum_xor_i.uneq
+s[5] <= xorgate:sumxors:5:sum_xor_i.uneq
+s[6] <= xorgate:sumxors:6:sum_xor_i.uneq
+s[7] <= xorgate:sumxors:7:sum_xor_i.uneq
+s[8] <= xorgate:sumxors:8:sum_xor_i.uneq
+s[9] <= xorgate:sumxors:9:sum_xor_i.uneq
+s[10] <= xorgate:sumxors:10:sum_xor_i.uneq
+s[11] <= xorgate:sumxors:11:sum_xor_i.uneq
+s[12] <= xorgate:sumxors:12:sum_xor_i.uneq
+s[13] <= xorgate:sumxors:13:sum_xor_i.uneq
+s[14] <= xorgate:sumxors:14:sum_xor_i.uneq
+s[15] <= xorgate:sumxors:15:sum_xor_i.uneq
+s[16] <= xorgate:sumxors:16:sum_xor_i.uneq
+s[17] <= xorgate:sumxors:17:sum_xor_i.uneq
+s[18] <= xorgate:sumxors:18:sum_xor_i.uneq
+s[19] <= xorgate:sumxors:19:sum_xor_i.uneq
+s[20] <= xorgate:sumxors:20:sum_xor_i.uneq
+s[21] <= xorgate:sumxors:21:sum_xor_i.uneq
+s[22] <= xorgate:sumxors:22:sum_xor_i.uneq
+s[23] <= xorgate:sumxors:23:sum_xor_i.uneq
+s[24] <= xorgate:sumxors:24:sum_xor_i.uneq
+s[25] <= xorgate:sumxors:25:sum_xor_i.uneq
+s[26] <= xorgate:sumxors:26:sum_xor_i.uneq
+s[27] <= xorgate:sumxors:27:sum_xor_i.uneq
+s[28] <= xorgate:sumxors:28:sum_xor_i.uneq
+s[29] <= xorgate:sumxors:29:sum_xor_i.uneq
+s[30] <= xorgate:sumxors:30:sum_xor_i.uneq
+s[31] <= xorgate:sumxors:31:sum_xor_i.uneq
+cout <= abcgate:abc_33.abc
+cin => xorgate:sumxors:0:sum_xor_i.B
+cin => Cin_map_G:Cin_map_G_1.Cin
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:0:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:1:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:2:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:3:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:4:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:5:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:6:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:7:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:8:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:9:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:10:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:11:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:12:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:13:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:14:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:15:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:16:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:17:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:18:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:19:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:20:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:21:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:22:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:23:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:24:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:25:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:26:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:27:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:28:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:29:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:30:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\xor_gates:31:xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:1:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:2:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:3:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:4:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:5:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:6:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:7:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:8:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:9:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:10:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:11:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:12:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:13:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:14:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:15:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:16:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:17:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:18:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:19:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:20:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:21:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:22:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:23:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:24:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:25:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:26:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:27:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:28:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:29:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:30:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:\and_gates:31:and_i
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|Cin_map_G:Cin_map_G_1
+A => Bit0_G.IN0
+A => Bit0_G.IN0
+B => Bit0_G.IN1
+B => Bit0_G.IN1
+Cin => Bit0_G.IN1
+Bit0_G <= Bit0_G.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_1
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_2
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_3
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_4
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_5
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_6
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_7
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_8
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_9
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_10
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_11
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_12
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_13
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_14
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_15
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_16
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_1
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_2
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_3
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_4
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_5
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_6
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_7
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_8
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_9
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_10
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_11
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_12
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_13
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_14
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_15
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_16
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_17
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_18
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_19
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_20
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_21
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_22
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_23
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_24
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_17
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_18
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_19
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_20
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_21
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_22
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_23
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_24
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_25
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_26
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_27
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_28
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_25
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_26
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_27
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_28
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_29
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_30
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_31
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_32
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_33
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|andgate:and_34
+A => prod.IN0
+B => prod.IN1
+prod <= prod.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c3
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c5
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c6
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c7
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c9
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c10
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c12
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c11
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c13
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c14
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c17
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c18
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c20
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c24
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c15
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c19
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c21
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c22
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c25
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c26
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c28
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c23
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c27
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c29
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c30
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|abcgate:abc_c31
+A => abc.IN1
+B => abc.IN0
+C => abc.IN1
+abc <= abc.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:0:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:1:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:2:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:3:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:4:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:5:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:6:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:7:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:8:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:9:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:10:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:11:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:12:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:13:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:14:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:15:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:16:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:17:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:18:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:19:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:20:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:21:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:22:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:23:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:24:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:25:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:26:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:27:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:28:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:29:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:30:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|DUT|Dadda_MAC:add_instance|brentkung:bk1|xorgate:\sumxors:31:sum_xor_i
+A => uneq.IN0
+B => uneq.IN1
+uneq <= uneq.DB_MAX_OUTPUT_PORT_TYPE
+
+

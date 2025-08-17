@@ -1,0 +1,12 @@
+transcript on
+if {[file exists rtl_work]} {
+	vdel -lib rtl_work -all
+}
+vlib rtl_work
+vmap work rtl_work
+
+vcom -93 -work work {D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd}
+vcom -93 -work work {D:/sem5/VLsi/hw4/Assignment4/Assignment4/brentkung.vhd}
+vcom -93 -work work {D:/sem5/VLsi/hw4/Assignment4/Assignment4/DUT.vhdl}
+vcom -93 -work work {D:/sem5/VLsi/hw4/Assignment4/Assignment4/Dadda_MAC.vhdl}
+

@@ -1,0 +1,421 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/sem5/VLsi/hw4/Assignment4/Assignment4/simulation/modelsim
+Eabcgate
+Z1 w1698995019
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 0
+R0
+Z4 8D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd
+Z5 FD:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd
+l0
+L32 1
+VZdNiFE:aL]<Kko1OhjJ]E0
+!s100 A`YV:dA@Xkc6e^W`Mzlnl1
+Z6 OV;C;2020.1;71
+31
+Z7 !s110 1698995169
+!i10b 1
+Z8 !s108 1698995169.000000
+Z9 !s90 -reportprogress|300|-93|-work|work|D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd|
+Z10 !s107 D:/sem5/VLsi/hw4/Assignment4/Assignment4/components.vhd|
+!i113 1
+Z11 o-93 -work work
+Z12 tExplicit 1 CvgOpt 0
+Atrivial
+R2
+R3
+DEx4 work 7 abcgate 0 22 ZdNiFE:aL]<Kko1OhjJ]E0
+!i122 0
+l37
+L36 4
+VHQoQPYTIYNQBZ7^GHQPH72
+!s100 oTM8RiRC3dUFRiH_3MdLo2
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Eandgate
+R1
+R2
+R3
+!i122 0
+R0
+R4
+R5
+l0
+L9 1
+V1GhX:3fIbkZ?_2G8VKV:C1
+!s100 z@oRC9OIc<FdRfSfB8@W[1
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Atrivial
+R2
+R3
+DEx4 work 7 andgate 0 22 1GhX:3fIbkZ?_2G8VKV:C1
+!i122 0
+l14
+L13 4
+V;ihzC88cgI6RebDeY<z=Z3
+!s100 5UC7NA4o5=R<iDG_K]0LU0
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Ebrentkung
+Z13 w1696698433
+R2
+R3
+!i122 1
+R0
+Z14 8D:/sem5/VLsi/hw4/Assignment4/Assignment4/brentkung.vhd
+Z15 FD:/sem5/VLsi/hw4/Assignment4/Assignment4/brentkung.vhd
+l0
+L5 1
+Vz<n5Xb^UQzn^C?i5W:d]m1
+!s100 <:ealm]N357CoXKQ5<5^E1
+R6
+31
+R7
+!i10b 1
+R8
+Z16 !s90 -reportprogress|300|-93|-work|work|D:/sem5/VLsi/hw4/Assignment4/Assignment4/brentkung.vhd|
+Z17 !s107 D:/sem5/VLsi/hw4/Assignment4/Assignment4/brentkung.vhd|
+!i113 1
+R11
+R12
+Abehave
+R2
+R3
+DEx4 work 9 brentkung 0 22 z<n5Xb^UQzn^C?i5W:d]m1
+!i122 1
+l110
+L14 262
+V9bMJJ^Z@]]?[16N;EmhMb2
+!s100 ;c@X?WF2Zc:Wl:3QQ>[:h0
+R6
+31
+R7
+!i10b 1
+R8
+R16
+R17
+!i113 1
+R11
+R12
+Ecin_map_g
+R1
+R2
+R3
+!i122 0
+R0
+R4
+R5
+l0
+L47 1
+V6>R]`>[H:L1enhhT2PknG3
+!s100 aAS9W7CMW03W8i?gE3WF>1
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Atrivial
+R2
+R3
+DEx4 work 9 cin_map_g 0 22 6>R]`>[H:L1enhhT2PknG3
+!i122 0
+l52
+L51 4
+V3E?KQ@Z<i_UaZzKDPk5B]3
+!s100 D>F3BfP@S@jK0`b4I6aU_0
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Edadda_mac
+Z18 w1698994669
+R2
+R3
+!i122 3
+R0
+Z19 8D:/sem5/VLsi/hw4/Assignment4/Assignment4/Dadda_MAC.vhdl
+Z20 FD:/sem5/VLsi/hw4/Assignment4/Assignment4/Dadda_MAC.vhdl
+l0
+L8 1
+V`O[<P=^Cze`T>o@Hb?ZRd1
+!s100 3HR[c@]J]Clhc=Cn?oe9M3
+R6
+31
+R7
+!i10b 1
+R8
+Z21 !s90 -reportprogress|300|-93|-work|work|D:/sem5/VLsi/hw4/Assignment4/Assignment4/Dadda_MAC.vhdl|
+Z22 !s107 D:/sem5/VLsi/hw4/Assignment4/Assignment4/Dadda_MAC.vhdl|
+!i113 1
+R11
+R12
+Astruct
+R2
+R3
+DEx4 work 9 dadda_mac 0 22 `O[<P=^Cze`T>o@Hb?ZRd1
+!i122 3
+l82
+L15 366
+Vzk4eF]9<42aOCn1Zg^g610
+!s100 ZQL9W]DiaCM_VBzgIA6V93
+R6
+31
+Z23 !s110 1698995170
+!i10b 1
+R8
+R21
+R22
+!i113 1
+R11
+R12
+Edut
+Z24 w1698994158
+R2
+R3
+!i122 2
+R0
+Z25 8D:/sem5/VLsi/hw4/Assignment4/Assignment4/DUT.vhdl
+Z26 FD:/sem5/VLsi/hw4/Assignment4/Assignment4/DUT.vhdl
+l0
+L7 1
+VAee_K`I1oiQz9W:=8bG151
+!s100 Q9fT11ghRMO_g92QAOROM3
+R6
+31
+R7
+!i10b 1
+R8
+Z27 !s90 -reportprogress|300|-93|-work|work|D:/sem5/VLsi/hw4/Assignment4/Assignment4/DUT.vhdl|
+Z28 !s107 D:/sem5/VLsi/hw4/Assignment4/Assignment4/DUT.vhdl|
+!i113 1
+R11
+R12
+Adutwrap
+R2
+R3
+DEx4 work 3 dut 0 22 Aee_K`I1oiQz9W:=8bG151
+!i122 2
+l21
+L12 23
+Vg0@UdGfCN=bkFgOXCV][S3
+!s100 o_JlVC1FOD<iHmamU6D1h3
+R6
+31
+R7
+!i10b 1
+R8
+R27
+R28
+!i113 1
+R11
+R12
+Efull_adder
+R1
+R2
+R3
+!i122 0
+R0
+R4
+R5
+l0
+L75 1
+VlQ8F89:k8lY8M74H4F_4l1
+!s100 6im<n7DRh]?Gc<A4Z3[KV3
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Atrivial
+R2
+R3
+DEx4 work 10 full_adder 0 22 lQ8F89:k8lY8M74H4F_4l1
+!i122 0
+l81
+L80 5
+Van`dF0o=De2GD6gP1feof0
+!s100 l[h?h=j0[gX@nXG=UKW9f3
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Ehalf_adder
+R1
+R2
+R3
+!i122 0
+R0
+R4
+R5
+l0
+L60 1
+Vn7<KJShPjY9YeNU2DjZz;1
+!s100 ]VmZI9jc]8<1@AmKLd9[k3
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Atrivial
+R2
+R3
+DEx4 work 10 half_adder 0 22 n7<KJShPjY9YeNU2DjZz;1
+!i122 0
+l66
+L65 5
+V4DM4:HO5QSIc]bSgD[5QA3
+!s100 VKXVSLcA@i[D`:LOJmo=m3
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Etestbench
+Z29 w1698994159
+R3
+R2
+!i122 4
+R0
+Z30 8D:/sem5/VLsi/hw4/Assignment4/Assignment4/Testbench.vhdl
+Z31 FD:/sem5/VLsi/hw4/Assignment4/Assignment4/Testbench.vhdl
+l0
+L7 1
+V]iKK_Z9L:G9B:i8c]3eFH0
+!s100 bWf8kl8zb90X@P1m>V^K20
+R6
+31
+R23
+!i10b 1
+Z32 !s108 1698995170.000000
+Z33 !s90 -reportprogress|300|-93|-work|work|D:/sem5/VLsi/hw4/Assignment4/Assignment4/Testbench.vhdl|
+!s107 D:/sem5/VLsi/hw4/Assignment4/Assignment4/Testbench.vhdl|
+!i113 1
+R11
+R12
+Abehave
+R3
+R2
+DEx4 work 9 testbench 0 22 ]iKK_Z9L:G9B:i8c]3eFH0
+!i122 4
+l69
+L9 132
+VM330hJEDFX?BhoPM]:OK@1
+!s100 oYHiTD0dd3^E;GOgaZmia2
+R6
+31
+R23
+!i10b 1
+R32
+R33
+Z34 !s107 D:/sem5/VLsi/hw4/Assignment4/Assignment4/Testbench.vhdl|
+!i113 1
+R11
+R12
+Exorgate
+R1
+R2
+R3
+!i122 0
+R0
+R4
+R5
+l0
+L20 1
+V11>ARBCW8ADdJ]NTjhKGL1
+!s100 I`0X7Z_NN;5RCORdN5;oL1
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Atrivial
+R2
+R3
+DEx4 work 7 xorgate 0 22 11>ARBCW8ADdJ]NTjhKGL1
+!i122 0
+l25
+L24 4
+VNG5bV[ozWWFQmFnIc5Q5<0
+!s100 RYK0?5IBJi:3K;zclgXzV2
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
